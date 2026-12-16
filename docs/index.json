@@ -1,6 +1,124 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "releases": [
+    {
+      "version": "0.207.0",
+      "ios_version": "145.14",
+      "build": 308,
+      "date": "2026-12-11",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "sections": [
+        {
+          "section": "Nouveautés",
+          "items": [
+            {
+              "title": "Votre année de lecture 2026",
+              "text": "Votre bilan de l'année est arrivé, à ouvrir depuis la carte « Mon année de lecture » de l'accueil. Touchez l'écran pour avancer ou reculer, gardez le doigt appuyé pour faire une pause. Une page sans données ne s'affiche pas : chacun voit le bilan qui lui ressemble. Avec moins de dix livres lus, le bilan tient en trois pages : la couverture, vos livres de l'année et le récap. Le bilan complet compte jusqu'à seize pages :",
+              "image": "assets/308/wrapped.png",
+              "video": "assets/308/wrapped.mp4"
+            },
+            {
+              "title": null,
+              "text": "Mon année de lecture : le nombre de livres lus, de pages et d'heures de lecture.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mes lectures : toutes les couvertures de l'année, vos coups de cœur en premier.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mois par mois : ce que vous avez lu chaque mois.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mes genres favoris : vos cinq genres et votre part de fiction.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mes voyages littéraires : la carte des pays de vos auteurs.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mes auteurs favoris : votre auteur de l'année, les trois suivants et les auteurs que vous avez découverts.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Vous êtes fan de : l'éditeur que vous avez le plus lu, et votre rang parmi ses lecteurs.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mes notes et critiques : la répartition de vos notes, vos critiques, les j'aime reçus, votre admirateur secret et votre critique la plus aimée.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mes insignes : les genres où vos critiques vous ont valu des points.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "À toute vitesse… ou pas : le livre lu le plus vite, le plus lent, et votre rythme moyen.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Ma PAL : les livres sortis de votre pile à lire.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Mon temps de lecture : le calendrier de vos jours de lecture, vos séances, votre plus longue série et vos livres et pages par mois.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Défis relevés : votre objectif annuel, vos bingos et vos défis.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Ma tour de Babel : la hauteur atteinte cette année.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Le récap : votre top 6 et vos chiffres clés sur un mur de couvertures, à partager.",
+              "image": null
+            },
+            {
+              "title": null,
+              "text": "Et en 2027 ? : de quoi fixer votre prochain objectif.",
+              "image": null
+            },
+            {
+              "title": "Votre bilan en story Instagram",
+              "text": "Chaque page du bilan annuel et du bilan mensuel se partage en story Instagram, sur le fond de votre choix, ou par les autres applis du téléphone.",
+              "image": null
+            }
+          ]
+        },
+        {
+          "section": "Corrections",
+          "items": [
+            {
+              "title": null,
+              "text": "Les widgets Babelio s'affichent de nouveau sur les iPhone restés sous iOS 16.0 ou une version antérieure, où ils apparaissaient vides.",
+              "image": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "0.207.0",
       "ios_version": "145.13",
